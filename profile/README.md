@@ -21,8 +21,8 @@
 
 - **No logs** — we don't collect your traffic, DNS queries or session history. What doesn't exist can't be handed over.
 - **WireGuard speed** — modern protocol, fast handshakes, low overhead. Browse, stream and game without the VPN feeling like a brake.
-- **24 locations** — servers across Europe, the Americas, Asia, Africa and Oceania. Pick a city, connect, done.
-- **One account, every device** — Windows, macOS, Linux, iOS, Android, Apple TV, routers and browser extensions. Up to 10 devices at once.
+- **Locations worldwide** — pick a city, connect, done.
+- **One account, every device** — Windows, macOS, Linux, iOS, Android, Apple TV, routers and browser extensions.
 - **RAM-only servers** — server data lives in memory and is wiped on reboot.
 - **Kill switch & leak protection** — if the tunnel drops, your traffic stops instead of leaking.
 
@@ -31,8 +31,8 @@
 | | |
 |---|---|
 | Protocol | WireGuard |
-| Locations | 24 cities worldwide |
-| Devices | 10 simultaneous connections |
+| Locations | Cities worldwide |
+| Devices | Every device you own |
 | Logging | None — no traffic, DNS or session logs |
 | Support | Discord community + help center |
 
