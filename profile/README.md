@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="NORTHGATE — Private. Fast. Unlogged." width="100%">
+  <img src="banner-v2.png" alt="NORTHGATE — Private. Fast. Unlogged." width="100%">
 </p>
 
 <h1 align="center">NORTHGATE</h1>
